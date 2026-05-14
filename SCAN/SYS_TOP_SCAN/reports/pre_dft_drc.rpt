@@ -1,0 +1,67 @@
+In mode: all_dft...
+  Pre-DFT DRC enabled
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  	...checking for scan equivalents...
+  ...checking vector rules...
+  ...checking pre-dft rules...
+
+-----------------------------------------------------------------
+Begin Modeling violations...
+
+Warning: No scan equivalent exists for cell U0_CLK_GATE/Latch_Out_reg (SAEDLVT14_LDNQ_1). (TEST-120)
+
+Modeling violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+Begin Pre-DFT violations...
+
+ Warning: Clock input CK of DFF U0_PULSE_GEN/rcv_flop_reg was not controlled. (D1-1)
+Information: There are 70 other cells with the same violation. (TEST-171)
+ Warning: Set input SD of DFF U0_Register_File/Memory_reg[2][0] was not controlled. (D2-1)
+Information: There are 3 other cells with the same violation. (TEST-171)
+ Warning: Reset input RD of DFF U0_DATA_SYNC/sync_reg_reg[0] was not controlled. (D3-1)
+Information: There are 349 other cells with the same violation. (TEST-171)
+ Warning: Clock input CK of DFF U0_ALU_16B/OUT_VALID_reg not active when clocks are set on. (D9-1)
+Information: There are 16 other cells with the same violation. (TEST-171)
+
+Pre-DFT violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 443
+
+-----------------------------------------------------------------
+
+1 MODELING VIOLATION
+     1 Cell has no scan equivalent violation (TEST-120)
+
+442 PRE-DFT VIOLATIONS
+    71 Uncontrollable clock input of flip-flop violations (D1)
+     4 DFF set/reset line not controlled violations (D2)
+   350 DFF set/reset line not controlled violations (D3)
+    17 Clock_port not active when clocks set to on violations (D9)
+
+
+Warning: Violations occurred during test design rule checking. (TEST-124)
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  358 out of 362 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITH VIOLATIONS
+      * 358 cells have test design rule violations
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *   4 cells are valid scan cells
+
+Information: Test design rule checking completed. (TEST-123)
+1

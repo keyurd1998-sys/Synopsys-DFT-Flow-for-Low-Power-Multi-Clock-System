@@ -1,0 +1,1468 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:59:17 2026
+****************************************
+
+
+   min_delay/hold ('ALU_CLK' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   U0_ALU_16B/ALU_OUT_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[8]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[9]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[10]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[11]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[12]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[13]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[14]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[15]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/OUT_VALID_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[0]/D
+                                0.09           0.06 r        -0.04  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[4]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[2]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[3]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[5]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_ALU_16B/OUT_VALID_reg/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[6]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[7]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[1]/D
+                                0.09           0.08 r        -0.02  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[9]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[10]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[11]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[12]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[13]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[14]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[15]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+   U0_ALU_16B/ALU_OUT_reg[8]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+
+
+   min_delay/hold ('REF_CLK' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[0][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[1][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[2][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[3][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/sync_reg_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_RST_SYNC_REF/sync_reg_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[3][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/enable_flop_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/enable_pulse_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[8]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[9]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[10]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[11]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[12]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[13]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[14]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[15]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[1][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[2][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[0][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_RST_SYNC_REF/sync_reg_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[9][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[9][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[9][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[9][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[9][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[9][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[0][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[1][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[2][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[3][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/sync_reg_reg[1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_RST_SYNC_REF/sync_reg_reg[1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[6][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[10][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[14][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[4][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[4][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[4][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[4][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[4][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[4][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[4][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[5][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[9][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[13][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/sync_reg_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[7][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[8][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[11][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[12][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[15][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_Valid_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/RdData_reg[7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/enable_flop_reg/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Register_File/Memory_reg[3][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_r2w_sync/sync_reg_reg[0][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[7]/SI
+                                0.10           0.02 f        -0.07  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[6]/SI
+                                0.10           0.02 f        -0.07  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[2][2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[3]/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[0][5]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[0][2]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[3][6]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[5]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[4][0]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[3][4]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[2][1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[0][3]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][0]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[0][4]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[0][6]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[3][3]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[0]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[0][7]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[3][7]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[3]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[2][3]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[3][2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[3][5]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][4]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][6]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[2][6]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/RdData_Valid_reg/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[2][5]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][3]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][5]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[1][7]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[2][4]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_Register_File/Memory_reg[2][0]/SI
+                                0.10           0.03 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/RdData_reg[7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[0][1]/SI
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_DATA_SYNC/sync_bus_reg[0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[8]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[9]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[10]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[11]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[12]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[13]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[14]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_SYS_CTRL/ALU_OUT_REG_reg[15]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[3][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[5][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[9][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[13][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[6][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[10][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[14][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[4][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[8][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[12][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[7][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[11][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[15][7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[3][0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Register_File/Memory_reg[2][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[3][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[2][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[3][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[3][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[3][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[3][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[2][7]/SI
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[2][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[4][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[5][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[1][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[0][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[6][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_mem/FIFO_MEM_reg[7][7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[3][6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_SYS_CTRL/ADDR_REG_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[3][1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_CLK_GATE/Latch_Out_reg/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[1][3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[1][5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[1][0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Register_File/Memory_reg[1][7]/D
+                                0.10           0.05 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[3][0]/SI
+                                0.09           0.05 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[1][1]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[1][2]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[1][4]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/gray_w_ptr_reg[0]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[1][6]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[1]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[0]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[3]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_SYS_CTRL/current_state_reg[1]/D
+                                0.09           0.06 r        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[0][4]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[0][1]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[0][0]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Async_fifo/u_fifo_wr/w_ptr_reg[0]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[2][2]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[0][2]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_Register_File/Memory_reg[0][7]/D
+                                0.10           0.06 f        -0.03  (VIOLATED)
+   U0_Register_File/Memory_reg[0][3]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_Register_File/Memory_reg[0][5]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_Register_File/Memory_reg[0][6]/D
+                                0.09           0.06 r        -0.03  (VIOLATED)
+   U0_Register_File/Memory_reg[2][5]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_Register_File/Memory_reg[2][6]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_Register_File/Memory_reg[2][4]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_DATA_SYNC/enable_pulse_reg/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_Register_File/Memory_reg[2][3]/D
+                                0.10           0.08 f        -0.02  (VIOLATED)
+   U0_Register_File/Memory_reg[2][7]/D
+                                0.10           0.08 f        -0.02  (VIOLATED)
+
+
+   min_delay/hold ('UART_CLK' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   U1_RST_SYNC_UART/sync_reg_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U1_RST_SYNC_UART/sync_reg_reg[1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U1_RST_SYNC_UART/sync_reg_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[3]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[4]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[5]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[6]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[3]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[4]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[5]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[6]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/gen_clk_reg/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/gen_clk_reg/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[5]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/counter_reg[6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/counter_reg[6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Integer_Clock_Divider_TX/gen_clk_reg/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U1_Integer_Clock_Divider_RX/gen_clk_reg/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+
+
+   min_delay/hold ('UART_RX_CLK' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[0]/SI
+                                0.10          -8.15 f        -8.25  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_data_reg[2]/D
+                                0.09          -8.13 r        -8.23  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_bit_reg/D
+                                0.09          -8.12 r        -8.22  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_stop_check/stp_err_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_FSM/current_state_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_parity_check/parity_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_strt_check/strt_glitch_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_data_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_FSM/current_state_reg[1]/SI
+                                0.10           0.02 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_data_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_bit_reg/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_FSM/current_state_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_data_reg[1]/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_data_reg[0]/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[1]/SI
+                                0.11           0.04 r        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_data_sampling/sampled_data_reg[0]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[0]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_stop_check/stp_err_reg/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_strt_check/strt_glitch_reg/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_parity_check/par_err_reg/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[6]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[4]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[2]/SI
+                                0.10           0.03 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[3]/SI
+                                0.10           0.03 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_parity_check/par_err_reg/SI
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[7]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[3]/SI
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[4]/SI
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_parity_check/parity_reg/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[1]/SI
+                                0.10           0.04 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_deserializer/P_DATA_reg[5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[0]/D
+                                0.10           0.05 f        -0.04  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[1]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[0]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/bit_cnt_reg[3]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_FSM/current_state_reg[1]/D
+                                0.10           0.06 f        -0.04  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_FSM/current_state_reg[2]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[1]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_FSM/current_state_reg[0]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[2]/D
+                                0.10           0.08 f        -0.02  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[3]/D
+                                0.10           0.08 f        -0.02  (VIOLATED)
+   U0_UART/U0_UART_RX/U0_edge_bit_counter/edge_cnt_reg[4]/D
+                                0.10           0.09 f        -0.01  (VIOLATED)
+
+
+   min_delay/hold ('UART_TX_CLK' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[0][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[1][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[2][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[3][1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_PULSE_GEN/rcv_flop_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/ser_done_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[1][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[2][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[3][0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_PULSE_GEN/pls_flop_reg/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[0][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[1][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[2][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[3][1]/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[7]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[5]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[4]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[6]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_FSM/current_state_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/gray_rd_ptr_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/gray_rd_ptr_reg[2]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/gray_rd_ptr_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[3]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[1]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_PULSE_GEN/pls_flop_reg/D
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[0]/SI
+                                0.10           0.02 f        -0.08  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_FSM/current_state_reg[1]/SI
+                                0.10           0.02 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/S_DATA_reg/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_FSM/current_state_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_w2r_sync/sync_reg_reg[0][0]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[3]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/gray_rd_ptr_reg[3]/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[2]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[1]/SI
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/ser_done_reg/D
+                                0.10           0.03 f        -0.07  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[0]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/gray_rd_ptr_reg[2]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[1]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/S_DATA_reg/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/counter_reg[3]/D
+                                0.10           0.04 f        -0.06  (VIOLATED)
+   U0_PULSE_GEN/rcv_flop_reg/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_FSM/current_state_reg[1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_FSM/current_state_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_FSM/current_state_reg[0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/gray_rd_ptr_reg[1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[1]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[2]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[3]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[4]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[5]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[6]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_serializer/parallel_data_reg[7]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[0]/D
+                                0.10           0.05 f        -0.05  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/gray_rd_ptr_reg[0]/D
+                                0.10           0.05 f        -0.04  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[1]/D
+                                0.10           0.05 f        -0.04  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[2]/D
+                                0.10           0.06 f        -0.03  (VIOLATED)
+   U0_Async_fifo/u_fifo_rd/rd_ptr_reg[0]/D
+                                0.10           0.07 f        -0.03  (VIOLATED)
+
+
+   min_capacitance
+
+                             Required        Actual
+   Net                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   UART_TX_O                    0.15           0.00          -0.15  (VIOLATED)
+
+   -----------------------------------------------------------------
+   Total                      1                  -0.15  
+
+1

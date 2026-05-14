@@ -1,0 +1,35 @@
+ 
+****************************************
+Report : DFT configuration
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:58:55 2026
+****************************************
+
+DFT Structures                         Status
+--------------                         --------
+Scan:                                  Enable
+Fix Sets:                              Enable
+Fix Resets:                            Enable
+Fix Clocks:                            Enable
+Fix Busses:                            Enable
+Fix Bdirectional Ports:                Enable
+Fix X Propagation:                     Disable
+Control Points:                        Disable
+Observe Points:                        Disable
+Test Points:                           Enable
+Testability:                           Disable
+Logic BIST:                            Disable
+Wrapper:                               Disable
+Boundary scan:                         Disable
+Scan Compression:                      Disable
+Streaming Compression:                 Disable
+Core Integration:                      Disable
+Power Control:                         Disable
+Pipeline Scan Data:                    Disable
+Clock Controller:                      Disable
+ConnectClockGating:                    Enable
+Mode Decoding Style:                   Binary
+IEEE 1500 control:                     Disable
+
+1

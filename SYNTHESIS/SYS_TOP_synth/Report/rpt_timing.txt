@@ -1,0 +1,313 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:45:07 2026
+****************************************
+
+Operating Conditions: tt0p8v25c   Library: saed14lvt_tt0p8v25c
+Wire Load Model Mode: top
+
+  Startpoint: U0_Register_File/Memory_reg[0][7]
+              (rising edge-triggered flip-flop clocked by REF_CLK)
+  Endpoint: U0_ALU_16B/ALU_OUT_reg[0]
+            (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Path Group: ALU_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYS_TOP            8000                  saed14lvt_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U0_Register_File/Memory_reg[0][7]/CK (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.00       0.00 r
+  U0_Register_File/Memory_reg[0][7]/Q (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.04       0.04 r
+  U0_Register_File/REG0[7] (Register_File)                0.00       0.04 r
+  U0_ALU_16B/A[7] (ALU_16B)                               0.00       0.04 r
+  U0_ALU_16B/div_60/a[7] (ALU_16B_DW_div_uns_0)           0.00       0.04 r
+  U0_ALU_16B/div_60/U16/X (SAEDLVT14_OR2_1)               0.09       0.13 r
+  U0_ALU_16B/div_60/U52/X (SAEDLVT14_AN4_0P5)             0.02       0.15 r
+  U0_ALU_16B/div_60/U30/X (SAEDLVT14_MUX2_MM_0P5)         0.02       0.18 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_6_1/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.05       0.23 r
+  U0_ALU_16B/div_60/U53/X (SAEDLVT14_AN3_0P5)             0.02       0.25 r
+  U0_ALU_16B/div_60/U36/X (SAEDLVT14_MUX2_MM_0P5)         0.02       0.27 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_5_1/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.05       0.32 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_5_2/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.35 r
+  U0_ALU_16B/div_60/U54/X (SAEDLVT14_AN2_1)               0.02       0.37 r
+  U0_ALU_16B/div_60/U41/X (SAEDLVT14_MUX2_MM_0P5)         0.03       0.39 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_4_1/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.05       0.44 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_4_2/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.47 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_4_3/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.50 r
+  U0_ALU_16B/div_60/U56/X (SAEDLVT14_AN2_1)               0.02       0.52 r
+  U0_ALU_16B/div_60/U45/X (SAEDLVT14_MUX2_MM_0P5)         0.03       0.54 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_3_1/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.05       0.60 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_3_2/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.63 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_3_3/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.66 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_3_4/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.68 r
+  U0_ALU_16B/div_60/U58/X (SAEDLVT14_AN3_0P5)             0.02       0.71 r
+  U0_ALU_16B/div_60/U48/X (SAEDLVT14_MUX2_MM_0P5)         0.03       0.73 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_2_1/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.05       0.79 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_2_2/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.82 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_2_3/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.85 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_2_4/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.88 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_2_5/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       0.91 r
+  U0_ALU_16B/div_60/U59/X (SAEDLVT14_AN2_1)               0.02       0.92 r
+  U0_ALU_16B/div_60/U50/X (SAEDLVT14_MUX2_MM_0P5)         0.03       0.95 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_1_1/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.05       1.00 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_1_2/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.03 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_1_3/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.06 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_1_4/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.09 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_1_5/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.12 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_1_6/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.15 r
+  U0_ALU_16B/div_60/U61/X (SAEDLVT14_AN2_1)               0.02       1.17 r
+  U0_ALU_16B/div_60/U51/X (SAEDLVT14_MUX2_MM_0P5)         0.03       1.20 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_0_1/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.05       1.25 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_0_2/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.28 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_0_3/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.31 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_0_4/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.34 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_0_5/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.37 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_0_6/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.40 r
+  U0_ALU_16B/div_60/u_div/u_fa_PartRem_0_0_7/CO (SAEDLVT14_ADDF_V1_1)
+                                                          0.03       1.43 r
+  U0_ALU_16B/div_60/quotient[0] (ALU_16B_DW_div_uns_0)
+                                                          0.00       1.43 r
+  U0_ALU_16B/U34/X (SAEDLVT14_AO221_0P5)                  0.02       1.44 r
+  U0_ALU_16B/U64/X (SAEDLVT14_AO221_0P5)                  0.02       1.46 r
+  U0_ALU_16B/U61/X (SAEDLVT14_OA31_1)                     0.02       1.48 r
+  U0_ALU_16B/ALU_OUT_reg[0]/D (SAEDLVT14_FDPRBQ_V2_1)     0.01       1.48 r
+  data arrival time                                                  1.48
+
+  clock ALU_CLK (rise edge)                              20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.20      19.80
+  U0_ALU_16B/ALU_OUT_reg[0]/CK (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.00      19.80 r
+  library setup time                                     -0.02      19.78
+  data required time                                                19.78
+  --------------------------------------------------------------------------
+  data required time                                                19.78
+  data arrival time                                                 -1.48
+  --------------------------------------------------------------------------
+  slack (MET)                                                       18.30
+
+
+  Startpoint: U0_SYS_CTRL/current_state_reg[2]
+              (rising edge-triggered flip-flop clocked by REF_CLK)
+  Endpoint: U0_CLK_GATE/Latch_Out_reg
+            (negative level-sensitive latch clocked by REF_CLK)
+  Path Group: REF_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYS_TOP            8000                  saed14lvt_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U0_SYS_CTRL/current_state_reg[2]/CK (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.00       0.00 r
+  U0_SYS_CTRL/current_state_reg[2]/Q (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.02       0.02 f
+  U0_SYS_CTRL/U55/X (SAEDLVT14_INV_S_1)                   0.02       0.03 r
+  U0_SYS_CTRL/U54/X (SAEDLVT14_NR2_MM_1)                  0.02       0.05 f
+  U0_SYS_CTRL/U80/X (SAEDLVT14_AN3_1)                     0.02       0.07 f
+  U0_SYS_CTRL/U12/X (SAEDLVT14_NR2_MM_1)                  0.02       0.09 r
+  U0_SYS_CTRL/U5/X (SAEDLVT14_INV_S_1)                    0.01       0.10 f
+  U0_SYS_CTRL/U78/X (SAEDLVT14_OR3_0P75)                  0.02       0.12 f
+  U0_SYS_CTRL/CLKG_EN (SYS_CTRL)                          0.00       0.12 f
+  U0_CLK_GATE/CLK_EN (CLK_GATE)                           0.00       0.12 f
+  U0_CLK_GATE/Latch_Out_reg/D (SAEDLVT14_LDNQ_1)          0.01       0.13 f
+  data arrival time                                                  0.13
+
+  clock REF_CLK (fall edge)                              10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  U0_CLK_GATE/Latch_Out_reg/G (SAEDLVT14_LDNQ_1)          0.00       9.80 f
+  time borrowed from endpoint                             0.00       9.80
+  data required time                                                 9.80
+  --------------------------------------------------------------------------
+  data required time                                                 9.80
+  data arrival time                                                 -0.13
+  --------------------------------------------------------------------------
+  slack (MET)                                                        9.67
+
+  Time Borrowing Information
+  --------------------------------------------------------------
+  REF_CLK nominal pulse width                            10.00   
+  library setup time                                     -0.01   
+  --------------------------------------------------------------
+  max time borrow                                         9.99   
+  actual time borrow                                      0.00   
+  --------------------------------------------------------------
+
+
+  Startpoint: UART_RX_IN (input port clocked by UART_CLK)
+  Endpoint: U0_UART/U0_UART_RX/U0_strt_check/strt_glitch_reg
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: RX_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYS_TOP            8000                  saed14lvt_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   54.25      54.25 r
+  UART_RX_IN (in)                                         0.00      54.25 r
+  U0_UART/RX_IN_S (UART)                                  0.00      54.25 r
+  U0_UART/U0_UART_RX/RX_IN (UART_RX)                      0.00      54.25 r
+  U0_UART/U0_UART_RX/U0_FSM/RX_IN (UART_RX_FSM)           0.00      54.25 r
+  U0_UART/U0_UART_RX/U0_FSM/U11/X (SAEDLVT14_OAI22_1)     0.02      54.27 f
+  U0_UART/U0_UART_RX/U0_FSM/strt_chk_en (UART_RX_FSM)     0.00      54.27 f
+  U0_UART/U0_UART_RX/U0_strt_check/strt_chk_en (UART_RX_strt_check)
+                                                          0.00      54.27 f
+  U0_UART/U0_UART_RX/U0_strt_check/U7/X (SAEDLVT14_INV_S_1)
+                                                          0.01      54.28 r
+  U0_UART/U0_UART_RX/U0_strt_check/U3/X (SAEDLVT14_AO32_1)
+                                                          0.01      54.30 r
+  U0_UART/U0_UART_RX/U0_strt_check/strt_glitch_reg/D (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.01      54.30 r
+  data arrival time                                                 54.30
+
+  clock RX_CLK (rise edge)                              271.27     271.27
+  clock network delay (ideal)                             0.00     271.27
+  clock uncertainty                                      -0.20     271.07
+  U0_UART/U0_UART_RX/U0_strt_check/strt_glitch_reg/CK (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.00     271.07 r
+  library setup time                                     -0.02     271.05
+  data required time                                               271.05
+  --------------------------------------------------------------------------
+  data required time                                               271.05
+  data arrival time                                                -54.30
+  --------------------------------------------------------------------------
+  slack (MET)                                                      216.75
+
+
+  Startpoint: U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[0]
+              (rising edge-triggered flip-flop clocked by TX_CLK)
+  Endpoint: UART_TX_O (output port clocked by TX_CLK)
+  Path Group: TX_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYS_TOP            8000                  saed14lvt_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[0]/CK (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.00       0.00 r
+  U0_UART/U0_UART_TX/U0_parity_Calc/parallel_data_reg[0]/Q (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.01       0.01 r
+  U0_UART/U0_UART_TX/U0_parity_Calc/U5/X (SAEDLVT14_INV_S_1)
+                                                          0.02       0.03 f
+  U0_UART/U0_UART_TX/U0_parity_Calc/U7/X (SAEDLVT14_EO4_1)
+                                                          0.03       0.06 f
+  U0_UART/U0_UART_TX/U0_parity_Calc/U2/X (SAEDLVT14_EN3_1)
+                                                          0.03       0.09 f
+  U0_UART/U0_UART_TX/U0_parity_Calc/par_bit (UART_TX_parity_Calc)
+                                                          0.00       0.09 f
+  U0_UART/U0_UART_TX/U0_MUX/par_bit (UART_TX_MUX)         0.00       0.09 f
+  U0_UART/U0_UART_TX/U0_MUX/U5/X (SAEDLVT14_ND2B_U_0P5)
+                                                          0.01       0.10 f
+  U0_UART/U0_UART_TX/U0_MUX/U4/X (SAEDLVT14_AO32_1)       0.02       0.12 f
+  U0_UART/U0_UART_TX/U0_MUX/TX_OUT (UART_TX_MUX)          0.00       0.12 f
+  U0_UART/U0_UART_TX/TX_OUT (UART_TX)                     0.00       0.12 f
+  U0_UART/TX_OUT_S (UART)                                 0.00       0.12 f
+  UART_TX_O (out)                                         0.00       0.12 f
+  data arrival time                                                  0.12
+
+  clock TX_CLK (rise edge)                             8680.54    8680.54
+  clock network delay (ideal)                             0.00    8680.54
+  clock uncertainty                                      -0.20    8680.34
+  output external delay                                 -54.25    8626.09
+  data required time                                              8626.09
+  --------------------------------------------------------------------------
+  data required time                                              8626.09
+  data arrival time                                                 -0.12
+  --------------------------------------------------------------------------
+  slack (MET)                                                     8625.97
+
+
+  Startpoint: U0_UART/U0_UART_RX/U0_parity_check/par_err_reg
+              (rising edge-triggered flip-flop clocked by RX_CLK)
+  Endpoint: parity_error
+            (output port clocked by UART_CLK)
+  Path Group: UART_CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SYS_TOP            8000                  saed14lvt_tt0p8v25c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  U0_UART/U0_UART_RX/U0_parity_check/par_err_reg/CK (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.00       0.00 r
+  U0_UART/U0_UART_RX/U0_parity_check/par_err_reg/Q (SAEDLVT14_FDPRBQ_V2_1)
+                                                          0.02       0.02 f
+  U0_UART/U0_UART_RX/U0_parity_check/par_err (UART_RX_parity_check)
+                                                          0.00       0.02 f
+  U0_UART/U0_UART_RX/parity_error (UART_RX)               0.00       0.02 f
+  U0_UART/parity_error (UART)                             0.00       0.02 f
+  parity_error (out)                                      0.00       0.02 f
+  data arrival time                                                  0.02
+
+  clock UART_CLK (rise edge)                            271.27     271.27
+  clock network delay (ideal)                             0.00     271.27
+  clock uncertainty                                      -0.20     271.07
+  output external delay                                 -54.25     216.81
+  data required time                                               216.81
+  --------------------------------------------------------------------------
+  data required time                                               216.81
+  data arrival time                                                 -0.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                      216.80
+
+
+1

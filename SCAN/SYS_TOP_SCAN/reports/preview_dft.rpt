@@ -1,0 +1,58 @@
+
+Information: Starting test design rule checking. (TEST-222)
+Warning: Violations occurred during test design rule checking. (TEST-124)
+Information: Test design rule checking completed. (TEST-123)
+    Running Autofix
+  Architecting Test Points
+
+Information: Starting test design rule checking. (TEST-222)
+Warning: Violations occurred during test design rule checking. (TEST-124)
+Information: Test design rule checking completed. (TEST-123)
+  Architecting Scan Chains
+Warning: Port 'ScanReset' cannot be used as a scan port. It has been previously inferred as an asynchronous signal. (TEST-337)
+
+****************************************
+Preview_dft report
+For    : 'Insert_dft' command
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:58:59 2026
+****************************************
+
+Number of chains: 5
+Scan methodology: full_scan
+Scan style: multiplexed_flip_flop
+Clock domain: no_mix
+
+
+Scan chain '1' (ScanIn[4] --> ScanOut[4]) contains 85 cells
+
+
+Scan chain '2' (ScanIn[3] --> ScanOut[3]) contains 18 cells
+
+
+Scan chain '3' (ScanIn[2] --> ScanOut[2]) contains 88 cells
+
+
+Scan chain '4' (ScanIn[1] --> ScanOut[1]) contains 85 cells
+
+
+Scan chain '5' (ScanIn[0] --> ScanOut[0]) contains 85 cells
+
+
+
+************ Test Point Plan Report ************
+Total number of test points  : 5
+Number of Autofix test points: 5
+Number of Wrapper test points: 0
+Number of test modes         : 1
+Number of test point enables : 0
+Number of data sources       : 2
+Number of data sinks         : 0
+**************************************************
+
+Dft signals:
+ TestData: ScanClock (no hookup pin)
+ TestData: ScanReset (no hookup pin)
+ TestMode: TestMode (no hookup pin)
+1

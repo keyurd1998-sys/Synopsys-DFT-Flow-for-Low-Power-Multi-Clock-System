@@ -1,0 +1,608 @@
+STIL 1.0 {
+    Design 2005;
+}
+Header {
+    Title "Minimal STIL for design `SYS_TOP'";
+    Date "Sat May  9 15:58:54 2026";
+    Source "DFT Compiler T-2022.03-SP4";
+}
+Signals {
+    "REF_CLK" In;
+    "RST_N" In;
+    "UART_CLK" In;
+    "UART_RX_IN" In;
+    "UART_TX_O" Out;
+    "framing_error" Out;
+    "parity_error" Out;
+    "ScanClock" In;
+    "ScanReset" In;
+    "ScanEnable" In;
+    "TestMode" In;
+    "ScanIn[4]" In;
+    "ScanIn[3]" In;
+    "ScanIn[2]" In;
+    "ScanIn[1]" In;
+    "ScanIn[0]" In;
+    "ScanOut[4]" Out;
+    "ScanOut[3]" Out;
+    "ScanOut[2]" Out;
+    "ScanOut[1]" Out;
+    "ScanOut[0]" Out;
+}
+SignalGroups {
+    "_si" = '"ScanIn[4]" + "ScanIn[3]" + "ScanIn[2]" + "ScanIn[1]" + "ScanIn[0]"
+    ' {
+        ScanIn;
+    }
+    "_so" = '"ScanOut[4]" + "ScanOut[3]" + "ScanOut[2]" + "ScanOut[1]" + 
+    "ScanOut[0]"' {
+        ScanOut;
+    }
+    "_clk" = '"REF_CLK" + "RST_N" + "UART_CLK" + "ScanClock" + "ScanReset"';
+    "all_inputs" = '"REF_CLK" + "RST_N" + "UART_CLK" + "UART_RX_IN" + 
+    "ScanClock" + "ScanReset" + "ScanEnable" + "TestMode" + "ScanIn[4]" + 
+    "ScanIn[3]" + "ScanIn[2]" + "ScanIn[1]" + "ScanIn[0]"';
+    "all_outputs" = '"UART_TX_O" + "framing_error" + "parity_error" + 
+    "ScanOut[4]" + "ScanOut[3]" + "ScanOut[2]" + "ScanOut[1]" + "ScanOut[0]"';
+    "all_ports" = '"all_inputs" + "all_outputs"';
+    "_pi" = '"REF_CLK" + "RST_N" + "UART_CLK" + "UART_RX_IN" + "ScanClock" + 
+    "ScanReset" + "ScanEnable" + "TestMode" + "ScanIn[4]" + "ScanIn[3]" + 
+    "ScanIn[2]" + "ScanIn[1]" + "ScanIn[0]"';
+    "_po" = '"UART_TX_O" + "framing_error" + "parity_error" + "ScanOut[4]" + 
+    "ScanOut[3]" + "ScanOut[2]" + "ScanOut[1]" + "ScanOut[0]"';
+}
+ScanStructures {
+    ScanChain "1" {
+        ScanLength 85;
+        ScanIn "ScanIn[4]";
+        ScanOut "ScanOut[4]";
+        ScanEnable "ScanEnable";
+        ScanMasterClock "REF_CLK";
+    }
+    ScanChain "2" {
+        ScanLength 18;
+        ScanIn "ScanIn[3]";
+        ScanOut "ScanOut[3]";
+        ScanEnable "ScanEnable";
+        ScanMasterClock "UART_CLK";
+    }
+    ScanChain "3" {
+        ScanLength 88;
+        ScanIn "ScanIn[2]";
+        ScanOut "ScanOut[2]";
+        ScanEnable "ScanEnable";
+        ScanMasterClock "ScanClock";
+        ScanInversion 1;
+    }
+    ScanChain "4" {
+        ScanLength 85;
+        ScanIn "ScanIn[1]";
+        ScanOut "ScanOut[1]";
+        ScanEnable "ScanEnable";
+        ScanMasterClock "REF_CLK";
+    }
+    ScanChain "5" {
+        ScanLength 85;
+        ScanIn "ScanIn[0]";
+        ScanOut "ScanOut[0]";
+        ScanEnable "ScanEnable";
+        ScanMasterClock "REF_CLK";
+    }
+}
+Timing {
+    WaveformTable "_default_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "ScanClock" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "ScanReset" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+            "UART_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "REF_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "RST_N" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_multiclock_capture_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "ScanClock" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "UART_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "REF_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "RST_N" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+            "ScanReset" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_allclock_capture_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "ScanClock" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "UART_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "REF_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "RST_N" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+            "ScanReset" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_allclock_launch_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "ScanClock" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "UART_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "REF_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "RST_N" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+            "ScanReset" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+        }
+    }
+    WaveformTable "_allclock_launch_capture_WFT_" {
+        Period '100ns';
+        Waveforms {
+            "all_inputs" {
+                0 {
+                    '0ns' D;
+                }
+            }
+            "all_inputs" {
+                1 {
+                    '0ns' U;
+                }
+            }
+            "all_inputs" {
+                Z {
+                    '0ns' Z;
+                }
+            }
+            "all_inputs" {
+                N {
+                    '0ns' N;
+                }
+            }
+            "all_outputs" {
+                X {
+                    '0ns' X;
+                    '40ns' X;
+                }
+            }
+            "all_outputs" {
+                H {
+                    '0ns' X;
+                    '40ns' H;
+                }
+            }
+            "all_outputs" {
+                T {
+                    '0ns' X;
+                    '40ns' T;
+                }
+            }
+            "all_outputs" {
+                L {
+                    '0ns' X;
+                    '40ns' L;
+                }
+            }
+            "ScanClock" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "UART_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "REF_CLK" {
+                P {
+                    '0ns' D;
+                    '45ns' U;
+                    '55ns' D;
+                }
+            }
+            "RST_N" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+            "ScanReset" {
+                P {
+                    '0ns' U;
+                    '45ns' D;
+                    '55ns' U;
+                }
+            }
+        }
+    }
+}
+Procedures {
+    "multiclock_capture" {
+        W "_multiclock_capture_WFT_";
+        C {
+            "all_inputs" = 010N01N1 \r5 N;
+            "all_outputs" = \r8 X;
+        }
+        F {
+            "TestMode" = 1;
+        }
+        V {
+            "_pi" = \r13 #;
+            "_po" = \r8 #;
+        }
+    }
+    "allclock_capture" {
+        W "_allclock_capture_WFT_";
+        C {
+            "all_inputs" = 010N01N1 \r5 N;
+            "all_outputs" = \r8 X;
+        }
+        F {
+            "TestMode" = 1;
+        }
+        V {
+            "_pi" = \r13 #;
+            "_po" = \r8 #;
+        }
+    }
+    "allclock_launch" {
+        W "_allclock_launch_WFT_";
+        C {
+            "all_inputs" = 010N01N1 \r5 N;
+            "all_outputs" = \r8 X;
+        }
+        F {
+            "TestMode" = 1;
+        }
+        V {
+            "_pi" = \r13 #;
+            "_po" = \r8 #;
+        }
+    }
+    "allclock_launch_capture" {
+        W "_allclock_launch_capture_WFT_";
+        C {
+            "all_inputs" = 010N01N1 \r5 N;
+            "all_outputs" = \r8 X;
+        }
+        F {
+            "TestMode" = 1;
+        }
+        V {
+            "_pi" = \r13 #;
+            "_po" = \r8 #;
+        }
+    }
+    "load_unload" {
+        W "_default_WFT_";
+        C {
+            "all_inputs" = 010N01N1 \r5 N;
+            "all_outputs" = \r8 X;
+        }
+        "Internal_scan_pre_shift" : V {
+            "ScanEnable" = 1;
+        }
+        Shift {
+            V {
+                "_clk" = P1PP1;
+                "_si" = \r5 #;
+                "_so" = \r5 #;
+            }
+        }
+    }
+}
+MacroDefs {
+    "test_setup" {
+        W "_default_WFT_";
+        C {
+            "all_inputs" = \r13 N;
+            "all_outputs" = \r8 X;
+        }
+        V {
+            "REF_CLK" = 0;
+            "RST_N" = 1;
+            "UART_CLK" = 0;
+            "ScanClock" = 0;
+            "ScanReset" = 1;
+            "TestMode" = 1;
+        }
+        V {
+        }
+    }
+}
+

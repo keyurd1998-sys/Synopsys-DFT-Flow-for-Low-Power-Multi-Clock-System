@@ -1,0 +1,76 @@
+ 
+****************************************
+Report : cell
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:59:17 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+U0_ALU_16B                ALU_16B_test_1                  234.831596
+                                                                    h, n
+U0_Async_fifo             Async_fifo_D_SIZE8_F_DEPTH8_P_SIZE4_test_1
+                                                          211.388404
+                                                                    h, n
+U0_CLKDIV_MUX             CLKDIV_MUX                      4.795200  h
+U0_CLK_GATE               CLK_GATE_test_1                 1.909200  h, n
+U0_DATA_SYNC              DATA_SYNC_NUM_STAGES2_BUS_WIDTH8_test_1
+                                                          21.756001 h, n
+U0_Integer_Clock_Divider_TX
+                          Integer_Clock_Divider_0_test_1  36.408001 h, n
+U0_PULSE_GEN              PULSE_GEN_test_1                2.974800  h, n
+U0_RST_SYNC_REF           RST_SYNC_NUM_STAGES2_0_test_1   3.951600  h, n
+U0_Register_File          Register_File_test_1            325.629609
+                                                                    h, n
+U0_SYS_CTRL               SYS_CTRL_test_1                 78.188401 h, n
+U0_UART                   UART_test_1                     227.905201
+                                                                    h, n
+U1                        SAEDLVT14_INV_S_1P5
+                                          saed14lvt_tt0p8v25c
+                                                          0.222000  
+U1_Integer_Clock_Divider_RX
+                          Integer_Clock_Divider_1_test_1  36.408001 h, n
+U1_RST_SYNC_UART          RST_SYNC_NUM_STAGES2_1_test_1   2.974800  h, n
+U2                        SAEDLVT14_TIE1_4
+                                          saed14lvt_tt0p8v25c
+                                                          0.399600  
+U3                        SAEDLVT14_TIE0_V1_2
+                                          saed14lvt_tt0p8v25c
+                                                          0.488400  
+U4                        SAEDLVT14_INV_S_1
+                                          saed14lvt_tt0p8v25c
+                                                          0.177600  
+U5                        SAEDLVT14_BUF_1 saed14lvt_tt0p8v25c
+                                                          0.266400  
+U6                        SAEDLVT14_INV_S_1P5
+                                          saed14lvt_tt0p8v25c
+                                                          0.222000  
+U7                        SAEDLVT14_MUXI2_B_1
+                                          saed14lvt_tt0p8v25c
+                                                          0.532800  
+U8                        SAEDLVT14_INV_S_0P5
+                                          saed14lvt_tt0p8v25c
+                                                          0.177600  
+U9                        SAEDLVT14_INV_S_0P5
+                                          saed14lvt_tt0p8v25c
+                                                          0.177600  
+U10                       SAEDLVT14_INV_S_0P5
+                                          saed14lvt_tt0p8v25c
+                                                          0.177600  
+U11                       SAEDLVT14_INV_S_0P5
+                                          saed14lvt_tt0p8v25c
+                                                          0.177600  
+U12                       SAEDLVT14_INV_S_0P5
+                                          saed14lvt_tt0p8v25c
+                                                          0.177600  
+--------------------------------------------------------------------------------
+Total 25 cells                                            1192.317614
+1

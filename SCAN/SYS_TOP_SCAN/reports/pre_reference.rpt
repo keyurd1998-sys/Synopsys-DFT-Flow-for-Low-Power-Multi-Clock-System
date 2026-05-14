@@ -1,0 +1,48 @@
+ 
+****************************************
+Report : reference
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:58:54 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+ALU_16B                         228.482396       1    228.482396  h, n
+Async_fifo_D_SIZE8_F_DEPTH8_P_SIZE4
+                                178.488003       1    178.488003  h, n
+CLKDIV_MUX                        5.416800       1      5.416800  h
+CLK_GATE                          0.932400       1      0.932400  h, n
+DATA_SYNC_NUM_STAGES2_BUS_WIDTH8
+                                 17.804401       1     17.804401  h, n
+Integer_Clock_Divider_0          33.655200       1     33.655200  h, n
+Integer_Clock_Divider_1          33.655200       1     33.655200  h, n
+PULSE_GEN                         2.530800       1      2.530800  h, n
+RST_SYNC_NUM_STAGES2_0            2.530800       1      2.530800  h, n
+RST_SYNC_NUM_STAGES2_1            2.530800       1      2.530800  h, n
+Register_File                   272.038808       1    272.038808  h, n
+SAEDLVT14_BUF_1    saed14lvt_tt0p8v25c
+                                  0.266400       1      0.266400  
+SAEDLVT14_INV_S_1  saed14lvt_tt0p8v25c
+                                  0.177600       1      0.177600  
+SAEDLVT14_TIE0_V1_2
+                   saed14lvt_tt0p8v25c
+                                  0.488400       1      0.488400  
+SAEDLVT14_TIE1_4   saed14lvt_tt0p8v25c
+                                  0.399600       1      0.399600  
+SYS_CTRL                         70.551601       1     70.551601  h, n
+UART                            213.564001       1    213.564001  h, n
+-----------------------------------------------------------------------------
+Total 17 references                                  1063.513212
+1

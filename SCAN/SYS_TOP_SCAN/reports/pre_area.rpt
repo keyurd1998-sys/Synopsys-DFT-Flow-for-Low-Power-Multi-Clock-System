@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:58:54 2026
+****************************************
+
+Library(s) Used:
+
+    saed14lvt_tt0p8v25c (File: /home/Keyur/Library/saed14lvt_tt0p8v25c.db)
+
+Number of ports:                          799
+Number of nets:                          3204
+Number of cells:                         2385
+Number of combinational cells:           1985
+Number of sequential cells:               362
+Number of macros/black boxes:               0
+Number of buf/inv:                        417
+Number of references:                      17
+
+Combinational area:                677.632798
+Buf/Inv area:                       79.209599
+Noncombinational area:             385.880413
+Macro/Black Box area:                0.000000
+Net Interconnect area:            1556.809749
+
+Total cell area:                  1063.513212
+Total area:                       2620.322960
+1

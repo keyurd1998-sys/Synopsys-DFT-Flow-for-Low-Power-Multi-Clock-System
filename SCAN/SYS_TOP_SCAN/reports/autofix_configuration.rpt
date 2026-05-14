@@ -1,0 +1,41 @@
+ 
+****************************************
+Report : Autofix configuration
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:58:55 2026
+****************************************
+
+========================================
+TEST MODE: all_dft
+VIEW     : Specification
+========================================
+Fix type:                              FixBidirectional
+Fix method:                            Input
+
+Fix type:                              Clock
+Control signal:                        TestMode (TestMode)
+TestData signal:                       ScanClock (TestData MasterClock ScanMasterClock)
+Fix method:                            Mux
+Fix latches:                           Disable
+Fix clocks used as data:               Disable
+
+Fix type:                              Reset
+Control signal:                        TestMode (TestMode)
+TestData signal:                       ScanReset (TestData Reset)
+Fix method:                            Mux
+Fix latches:                           Disable
+
+Fix type:                              Set
+Control signal:                        TestMode (TestMode)
+TestData signal:                       ScanReset (TestData Reset)
+Fix method:                            Mux
+Fix latches:                           Disable
+
+Fix type:                              Internal_bus
+Fix method:                            Enable_one
+
+Fix type:                              External_bus
+Fix method:                            Disable_all
+
+1

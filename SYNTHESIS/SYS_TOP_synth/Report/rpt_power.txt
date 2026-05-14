@@ -1,0 +1,62 @@
+Loading db file '/home/Keyur/Library/saed14lvt_tt0p8v25c.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:45:17 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed14lvt_tt0p8v25c (File: /home/Keyur/Library/saed14lvt_tt0p8v25c.db)
+
+
+Operating Conditions: tt0p8v25c   Library: saed14lvt_tt0p8v25c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+SYS_TOP                8000              saed14lvt_tt0p8v25c
+
+
+Global Operating Voltage = 0.8  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  15.1635 uW   (96%)
+  Net Switching Power  = 563.5939 nW    (4%)
+                         ---------
+Total Dynamic Power    =  15.7271 uW  (100%)
+
+Cell Leakage Power     =   2.9120 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network     15.1110            0.2525        3.2049e+03           15.3667  (  82.47%)  i
+register       2.2010e-02        1.5378e-02        1.0175e+06            1.0549  (   5.66%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  3.0536e-02            0.2957        1.8854e+06            2.2117  (  11.87%)
+--------------------------------------------------------------------------------------------------
+Total             15.1635 uW         0.5636 uW     2.9061e+06 pW        18.6332 uW
+1

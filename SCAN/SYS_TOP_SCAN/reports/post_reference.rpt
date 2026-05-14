@@ -1,0 +1,59 @@
+ 
+****************************************
+Report : reference
+Design : SYS_TOP
+Version: T-2022.03-SP4
+Date   : Sat May  9 15:59:17 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+ALU_16B_test_1                  234.831596       1    234.831596  h, n
+Async_fifo_D_SIZE8_F_DEPTH8_P_SIZE4_test_1
+                                211.388404       1    211.388404  h, n
+CLKDIV_MUX                        4.795200       1      4.795200  h
+CLK_GATE_test_1                   1.909200       1      1.909200  h, n
+DATA_SYNC_NUM_STAGES2_BUS_WIDTH8_test_1
+                                 21.756001       1     21.756001  h, n
+Integer_Clock_Divider_0_test_1
+                                 36.408001       1     36.408001  h, n
+Integer_Clock_Divider_1_test_1
+                                 36.408001       1     36.408001  h, n
+PULSE_GEN_test_1                  2.974800       1      2.974800  h, n
+RST_SYNC_NUM_STAGES2_0_test_1     3.951600       1      3.951600  h, n
+RST_SYNC_NUM_STAGES2_1_test_1     2.974800       1      2.974800  h, n
+Register_File_test_1            325.629609       1    325.629609  h, n
+SAEDLVT14_BUF_1    saed14lvt_tt0p8v25c
+                                  0.266400       1      0.266400  
+SAEDLVT14_INV_S_0P5
+                   saed14lvt_tt0p8v25c
+                                  0.177600       5      0.888000  
+SAEDLVT14_INV_S_1  saed14lvt_tt0p8v25c
+                                  0.177600       1      0.177600  
+SAEDLVT14_INV_S_1P5
+                   saed14lvt_tt0p8v25c
+                                  0.222000       2      0.444000  
+SAEDLVT14_MUXI2_B_1
+                   saed14lvt_tt0p8v25c
+                                  0.532800       1      0.532800  
+SAEDLVT14_TIE0_V1_2
+                   saed14lvt_tt0p8v25c
+                                  0.488400       1      0.488400  
+SAEDLVT14_TIE1_4   saed14lvt_tt0p8v25c
+                                  0.399600       1      0.399600  
+SYS_CTRL_test_1                  78.188401       1     78.188401  h, n
+UART_test_1                     227.905201       1    227.905201  h, n
+-----------------------------------------------------------------------------
+Total 20 references                                  1192.317614
+1

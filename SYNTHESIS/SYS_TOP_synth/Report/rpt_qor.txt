@@ -111,8 +111,6 @@ Date   : Sat May  9 15:45:07 2026
   -----------------------------------
 
 
-  Hostname: mavenserver-RH1
-
   Compile CPU Statistics
   -----------------------------------------
   Resource Sharing:                    3.28
